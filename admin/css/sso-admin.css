@@ -1,0 +1,519 @@
+/**
+ * Mi SSO Plugin Enhanced - Admin CSS
+ * Estilos mejorados para la interfaz de administración
+ */
+
+/* Contenedor principal de clave secreta */
+.sso-secret-key-container {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+.sso-secret-key-container input[type="password"],
+.sso-secret-key-container input[type="text"] {
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding: 8px;
+}
+
+.sso-secret-key-container .button {
+    margin-left: 10px;
+    vertical-align: top;
+}
+
+/* Indicadores de estado */
+.sso-status-indicator {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.sso-status-indicator.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.sso-status-indicator.warning {
+    background: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.sso-status-indicator.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Área de visualización de clave */
+#secret_key_display {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+#secret_key_display label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+#secret_key_value {
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    background: #f8f8f8;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding: 8px;
+    resize: none;
+}
+
+/* Resultados de prueba de conexión */
+#connection_test_result {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    display: none;
+}
+
+#connection_test_result.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+#connection_test_result.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Secciones de configuración */
+.sso-config-section {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    margin: 20px 0;
+    padding: 20px;
+}
+
+.sso-config-section h3 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Logs y monitoreo */
+.sso-logs-container {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    max-height: 400px;
+    overflow-y: auto;
+    margin: 10px 0;
+}
+
+.sso-log-entry {
+    padding: 8px 12px;
+    border-bottom: 1px solid #e9ecef;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+}
+
+.sso-log-entry:last-child {
+    border-bottom: none;
+}
+
+.sso-log-entry.auth {
+    background: #e3f2fd;
+}
+
+.sso-log-entry.sync {
+    background: #f3e5f5;
+}
+
+.sso-log-entry.error {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.sso-log-timestamp {
+    color: #666;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.sso-log-message {
+    color: #333;
+}
+
+/* Planes de servicio */
+.sso-plans-list {
+    margin: 15px 0;
+}
+
+.sso-plan-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.sso-plan-item h4 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.sso-plan-roles,
+.sso-plan-capabilities {
+    margin: 8px 0;
+}
+
+.sso-role-badge,
+.sso-capability-badge {
+    display: inline-block;
+    background: #007cba;
+    color: #fff;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 11px;
+    margin: 2px 4px 2px 0;
+}
+
+.sso-capability-badge {
+    background: #00a32a;
+}
+
+/* Spinner de carga */
+.sso-loading {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #007cba;
+    border-radius: 50%;
+    animation: sso-spin 1s linear infinite;
+    margin-right: 5px;
+}
+
+@keyframes sso-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Tabs de navegación */
+.sso-tabs {
+    border-bottom: 1px solid #ccc;
+    margin: 20px 0 0 0;
+    padding: 0;
+}
+
+.sso-tabs a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #f1f1f1;
+    border: 1px solid #ccc;
+    border-bottom: none;
+    text-decoration: none;
+    color: #333;
+    margin-right: 5px;
+    border-radius: 4px 4px 0 0;
+}
+
+.sso-tabs a:hover {
+    background: #e9e9e9;
+}
+
+.sso-tabs a.active {
+    background: #fff;
+    color: #000;
+    font-weight: bold;
+}
+
+.sso-tab-content {
+    display: none;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-top: none;
+}
+
+.sso-tab-content.active {
+    display: block;
+}
+
+/* Estadísticas y métricas */
+.sso-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.sso-stat-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    text-align: center;
+}
+
+.sso-stat-number {
+    font-size: 24px;
+    font-weight: bold;
+    color: #007cba;
+    display: block;
+}
+
+.sso-stat-label {
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+    margin-top: 5px;
+}
+
+/* Alertas y notificaciones */
+.sso-alert {
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin: 10px 0;
+    border-left: 4px solid;
+}
+
+.sso-alert.info {
+    background: #d1ecf1;
+    border-color: #bee5eb;
+    color: #0c5460;
+}
+
+.sso-alert.success {
+    background: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.sso-alert.warning {
+    background: #fff3cd;
+    border-color: #ffeaa7;
+    color: #856404;
+}
+
+.sso-alert.error {
+    background: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+/* Formularios mejorados */
+.sso-form-group {
+    margin: 15px 0;
+}
+
+.sso-form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.sso-form-group input,
+.sso-form-group select,
+.sso-form-group textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.sso-form-group .description {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .sso-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .sso-secret-key-container .button {
+        margin: 5px 0;
+        display: block;
+        width: 100%;
+    }
+    
+    .sso-tabs a {
+        display: block;
+        margin: 0 0 5px 0;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+    }
+}
+
+/* Mejoras de accesibilidad */
+.sso-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Animaciones suaves */
+.sso-fade-in {
+    animation: sso-fadeIn 0.3s ease-in;
+}
+
+@keyframes sso-fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.sso-slide-down {
+    animation: sso-slideDown 0.3s ease-out;
+}
+
+@keyframes sso-slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tooltips informativos */
+.sso-tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: help;
+}
+
+.sso-tooltip .sso-tooltip-text {
+    visibility: hidden;
+    width: 200px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-radius: 4px;
+    padding: 8px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    margin-left: -100px;
+    font-size: 12px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.sso-tooltip:hover .sso-tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Mejoras para campos de configuración específicos */
+.sso-host-only,
+.sso-client-only {
+    transition: opacity 0.3s ease;
+}
+
+.sso-host-only.hidden,
+.sso-client-only.hidden {
+    opacity: 0.3;
+    pointer-events: none;
+}
+
+/* Botones de acción mejorados */
+.sso-action-buttons {
+    margin: 20px 0;
+    text-align: right;
+}
+
+.sso-action-buttons .button {
+    margin-left: 10px;
+}
+
+.sso-action-buttons .button-primary {
+    background: #007cba;
+    border-color: #005a87;
+}
+
+.sso-action-buttons .button-primary:hover {
+    background: #005a87;
+    border-color: #004066;
+}
+
+/* Indicadores de progreso */
+.sso-progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #f1f1f1;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.sso-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #007cba, #00a32a);
+    transition: width 0.3s ease;
+    border-radius: 10px;
+}
+
+/* Mejoras para la tabla de configuración de WordPress */
+.form-table .sso-config-row th {
+    width: 200px;
+    vertical-align: top;
+    padding-top: 15px;
+}
+
+.form-table .sso-config-row td {
+    padding-top: 10px;
+}
+
+/* Estilos para mensajes de estado específicos */
+.sso-connection-status {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.sso-connection-status.connected {
+    background: #d4edda;
+    color: #155724;
+}
+
+.sso-connection-status.disconnected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.sso-connection-status.testing {
+    background: #fff3cd;
+    color: #856404;
+}
